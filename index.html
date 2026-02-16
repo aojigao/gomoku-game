@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>五子棋 - Gomoku Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>五子棋</h1>
+        <div class="game-info">
+            <div id="current-player">当前玩家: <span id="player-indicator">黑棋</span></div>
+            <button id="restart-btn">重新开始</button>
+        </div>
+        <div id="board" class="board"></div>
+        <div id="winner-message" class="winner-message hidden"></div>
+    </div>
+    <script type="module" src="./src/game.js"></script>
+</body>
+</html>
